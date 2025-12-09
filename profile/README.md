@@ -8,7 +8,5 @@ We produce a lot of good stuff that we hope is of interest for you. On this prof
 
 We also have datasets and theses available on our website: [ucphchemometrics.com](https://ucphchemometrics.com/)
 
-
-
-### Disclaimer
-All materials on this profile are available for **public use**. While we take great care in our work, software, code, and data are provided **"as is"**. The Chemometrics Group, Department of Food Science, and University of Copenhagen accept no responsibility or liability for their use.
+> [!IMPORTANT]
+> All materials on this profile are available for **public use**. While we take great care in our work, software, code, and data are provided **"as is"**. The Chemometrics Group, Department of Food Science, and University of Copenhagen accept no responsibility or liability for their use.
